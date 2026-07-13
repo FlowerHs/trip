@@ -7,29 +7,29 @@ const budgetTotal = document.querySelector("#budget-total");
 
 const stops = [
   {
-    day: "Day 1",
+    day: "第 1 天",
     time: "09:00",
-    place: "Old Town walk",
-    notes: "Coffee, photos, and a relaxed first stop",
+    place: "老城漫步",
+    notes: "喝咖啡、拍照，轻松开启第一站",
   },
   {
-    day: "Day 1",
+    day: "第 1 天",
     time: "13:30",
-    place: "Local market lunch",
-    notes: "Try two signature dishes and buy snacks for the train",
+    place: "本地市场午餐",
+    notes: "尝两道招牌菜，再买些火车上的零食",
   },
   {
-    day: "Day 2",
+    day: "第 2 天",
     time: "10:00",
-    place: "Museum morning",
-    notes: "Book tickets before arrival",
+    place: "博物馆上午场",
+    notes: "到达前提前订票",
   },
 ];
 
 const budgetItems = [
-  { name: "Hotel", amount: 320 },
-  { name: "Food", amount: 180 },
-  { name: "Transit", amount: 95 },
+  { name: "酒店", amount: 320 },
+  { name: "餐饮", amount: 180 },
+  { name: "交通", amount: 95 },
 ];
 
 function renderStops() {
@@ -64,10 +64,10 @@ function renderBudget() {
 
 function addStop() {
   stops.push({
-    day: document.querySelector("#stop-day").value.trim() || "Day",
+    day: document.querySelector("#stop-day").value.trim() || "某一天",
     time: document.querySelector("#stop-time").value || "09:00",
-    place: document.querySelector("#stop-place").value.trim() || "New stop",
-    notes: document.querySelector("#stop-notes").value.trim() || "No notes yet",
+    place: document.querySelector("#stop-place").value.trim() || "新地点",
+    notes: document.querySelector("#stop-notes").value.trim() || "暂无备注",
   });
   renderStops();
 }

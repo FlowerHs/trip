@@ -1,19 +1,19 @@
-# Trip
+# 旅行计划
 
-Trip is a lightweight travel planning web app. It helps sketch a day-by-day itinerary, track budget items, and keep a compact packing checklist.
+这是一个轻量级旅行计划网页应用，用来安排每日行程、记录预算项目，并维护一份简洁的行李清单。
 
-## Features
+## 功能
 
-- Add itinerary stops with day, time, place, and notes.
-- Track budget items and see the total update instantly.
-- Toggle packing checklist items.
-- Works as a static site with no build step.
+- 添加包含天数、时间、地点和备注的行程地点。
+- 记录预算项目，并实时查看总金额。
+- 勾选行李清单中的准备事项。
+- 作为静态页面运行，不需要构建步骤。
 
-## Run locally
+## 本地运行
 
-Open `index.html` in a browser.
+用浏览器打开 `index.html` 即可。
 
-## Project structure
+## 项目结构
 
 ```text
 trip/
